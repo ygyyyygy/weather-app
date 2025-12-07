@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <title>Погода по координатам</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <main class="app">
+      <button id="add-widget-btn" class="button button_primary app__floating-button">
+        Добавить виджет
+      </button>
+
+      <div class="app__content">
+        <section id="widgets-container" class="widgets">
+          <!-- пупупу -->
+        </section>
+
+        <section class="map-section">
+          <h2 class="map-section__title">Карта местоположений</h2>
+
+          <div class="map-wrapper">
+            <img
+              id="map-image"
+              class="map"
+              src=""
+              alt="Карта пока не загружена"
+            >
+
+            <div class="map-zoom">
+              <button id="zoom-in" class="map-zoom__btn">+</button>
+              <button id="zoom-out" class="map-zoom__btn">−</button>
+            </div>
+          </div>
+        </section
+      </div>
+    </main>
+
+    <script src="scripts/api.js"></script>
+    <script src="scripts/validation.js"></script>
+    <script src="scripts/ui.js"></script>
+    <script src="scripts/map.js"></script>
+    <script src="scripts/main.js"></script>
+  </body>
+</html>
